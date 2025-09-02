@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$THEO - The Fighter's Coin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F3EFEA; /* Light beige background */
+        }
+        .bg-sunkissed-orange { background-color: #F4A261; }
+        .bg-earth-brown { background-color: #A47D5E; }
+        .text-earth-dark-brown { color: #4B4237; }
+        .text-earth-light { color: #F3EFEA; }
+        .border-sunkissed-orange { border-color: #F4A261; }
+        .hover-bg-sunkissed-orange-dark:hover { background-color: #E78F4E; }
+        .hover-bg-earth-brown-dark:hover { background-color: #8A6A4E; }
+        .text-sunkissed-orange { color: #F4A261; }
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(75, 66, 55, 0.1), 0 4px 6px -2px rgba(75, 66, 55, 0.05);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="text-earth-dark-brown">
+
+    <!-- Header -->
+    <header class="bg-sunkissed-orange sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-earth-light">$THEO</h1>
+            <div>
+                <a href="#about" class="text-earth-light hover:text-white px-3 py-2 rounded-md text-sm font-medium">Why $THEO</a>
+                <a href="#story" class="text-earth-light hover:text-white px-3 py-2 rounded-md text-sm font-medium">His Story</a>
+                <a href="#tokenomics" class="text-earth-light hover:text-white px-3 py-2 rounded-md text-sm font-medium">Tokenomics</a>
+                <a href="#" class="bg-earth-brown text-white font-bold py-2 px-4 rounded-full hover-bg-earth-brown-dark transition duration-300">Buy Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="bg-sunkissed-orange">
+        <section class="container mx-auto px-6 py-20 md:py-32 fade-in">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left text-white">
+                    <h2 class="text-5xl md:text-7xl font-black mb-4 leading-tight drop-shadow-lg">This is Theo.</h2>
+                    <p class="text-xl md:text-2xl mb-2 drop-shadow-md">He's not just a good boy.</p
+                    <p class="text-xl md:text-2xl font-bold mb-6 drop-shadow-md">He's a survivor.</p>
+                    <p class="text-lg max-w-lg mx-auto md:mx-0 drop-shadow-md">From the brink of death to the heart of crypto, $THEO coin celebrates the toughest fighter we know. He fought for his life, now we fight for the moon.</p>
+                    <div class="mt-8">
+                        <a href="#" class="bg-earth-brown text-white font-bold py-4 px-8 rounded-full text-lg hover-bg-earth-brown-dark transition duration-300 transform hover:scale-105 inline-block">Get $THEO</a>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <img src="https://i.imgur.com/PvuhMeD.jpeg" alt="A photo of Theo looking goofy" class="rounded-2xl card-shadow w-full max-w-md h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x600/A47D5E/F3EFEA?text=Theo';">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- The Story Section -->
+    <section id="story" class="bg-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-4xl font-bold text-earth-dark-brown mb-4">The Battle for His Life</h3>
+            <p class="text-lg text-gray-600 mb-12 max-w-3xl mx-auto">Theo's journey is one of incredible resilience. What started as a normal day quickly turned into a fight for survival.</p>
+            <div class="bg-F3EFEA p-10 rounded-2xl card-shadow max-w-4xl mx-auto fade-in" style="animation-delay: 200ms;">
+                <h4 class="text-2xl font-bold text-sunkissed-orange mb-4">The Emergency Laparotomy</h4>
+                <p class="text-left text-gray-700 leading-relaxed">
+                    One evening, Theo became critically ill. He was rushed to the emergency vet, where they discovered a life-threatening blockage in his intestines. The only option was a high-risk, emergency surgery: a laparotomy. The odds were stacked against him, but Theo's spirit refused to quit.
+                    <br><br>
+                    For hours, the surgical team worked to save him. It was a touch-and-go situation that tested everyone's limits. But against all odds, Theo pulled through. His recovery was long and difficult, but his determination inspired everyone around him. This coin isn't just a meme; it's a tribute to that fighting spirit. It's for all the underdogs who refuse to give up.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Coin Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl font-bold text-center text-earth-dark-brown mb-12">Why $THEO Coin?</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl card-shadow text-center fade-in" style="animation-delay: 400ms;">
+                    <div class="text-5xl mb-4 text-sunkissed-orange">❤️</div>
+                    <h4 class="text-xl font-bold mb-2">Built on Survival</h4>
+                    <p class="text-gray-600">This coin embodies Theo's incredible strength and unwavering will to live. It serves as a powerful symbol for everyone who has ever faced a tough battle. It's about overcoming impossible odds, staring down adversity, and coming back stronger and more determined than ever before.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl card-shadow text-center fade-in" style="animation-delay: 600ms;">
+                    <div class="text-5xl mb-4 text-sunkissed-orange">🌍</div>
+                    <h4 class="text-xl font-bold mb-2">Community Focused</h4>
+                    <p class="text-gray-600">We're building more than just a coin; we're building a pack. Inspired by Theo's journey, a portion of every transaction will be donated to animal rescue organizations and emergency surgical funds. Together, we can give other animals the same fighting chance that Theo had.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl card-shadow text-center fade-in" style="animation-delay: 800ms;">
+                    <div class="text-5xl mb-4 text-sunkissed-orange">🚀</div>
+                    <h4 class="text-xl font-bold mb-2">To The Moon!</h4>
+                    <p class="text-gray-600">Theo's story is our rocket fuel. His journey from near-death to happy and goofy inspires our mission to take $THEO to incredible new heights. This is more than a meme, it's a movement for every underdog. Join us as we write the next chapter of this amazing story.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tokenomics Section -->
+    <section id="tokenomics" class="bg-sunkissed-orange py-20 text-earth-light">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-4xl font-bold mb-10">Tokenomics</h3>
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 text-left">
+                <div class="bg-white/20 p-6 rounded-lg">
+                    <h4 class="text-2xl font-bold mb-2">Total Supply</h4>
+                    <p class="text-3xl font-mono">1,000,000,000 $THEO</p>
+                </div>
+                <div class="bg-white/20 p-6 rounded-lg">
+                    <h4 class="text-2xl font-bold mb-2">Taxes</h4>
+                    <p class="text-3xl font-mono">0% Buy / 0% Sell</p>
+                </div>
+                <div class="bg-white/20 p-6 rounded-lg">
+                    <h4 class="text-2xl font-bold mb-2">Creator Rewards</h4>
+                    <p class="text-lg">A small portion of the supply is held by the creator to directly cover the costs of Theo's life-saving surgery and his ongoing medications. Full transparency will be provided.</p>
+                </div>
+                <div class="bg-white/20 p-6 rounded-lg">
+                    <h4 class="text-2xl font-bold mb-2">Liquidity</h4>
+                    <p class="text-lg">Liquidity Pool (LP) tokens are burnt, and contract ownership is renounced. $THEO is a completely decentralized, community-driven project, safe for all investors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-earth-dark-brown text-earth-light py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-2xl font-bold mb-2">$THEO</p>
+            <p>Join the toughest community in crypto.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="text-earth-light hover:text-white">Twitter</a>
+                <a href="#" class="text-earth-light hover:text-white">Telegram</a>
+                <a href="#" class="text-earth-light hover:text-white">Chart</a>
+            </div>
+            <p class="mt-6 text-sm text-gray-400">&copy; 2024 Theo Coin. All Rights Reserved. Not financial advice.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
